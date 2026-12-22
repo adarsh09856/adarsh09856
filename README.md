@@ -38,7 +38,7 @@ Each card describes a private repository. The posters are original illustrations
 | **Next.js Chatbot** | **Ludrong Hotel** | **TMS SaaS Pro** |
 | :--- | :--- | :--- |
 | ![Next.js Chatbot concept](./assets/private/41.svg) | ![Ludrong Hotel concept](./assets/private/34.svg) | ![TMS SaaS Pro concept](./assets/private/51.svg) |
-| A Next.js chat workspace lets people work with AI-generated text and code in an editor beside the conversation. | Guests can compare rooms, explore dining and wellness options and plan experiences such as a ridge walk or hot stone bath. | A Fleetbase-based platform helps multiple transport companies manage dispatch, drivers, vehicles and trip tracking. |
+| A Next.js chat workspace lets people work with AI-generated text and code in an editor beside the conversation. | Guests can compare rooms, explore dining and wellness options and plan experiences such as a ridge walk or hot stone bath. | A platform helps multiple transport companies manage dispatch, drivers, vehicles and trip tracking. |
 | 🔒 Private · **1** commit | 🔒 Private · **2** commits | 🔒 Private · **86** commits |
 
 <details>
