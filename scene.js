@@ -50,6 +50,7 @@ $('.private-list').onclick=e=>{
  $('#poster').src=btn.querySelector('img').src
  $('#poster').alt=btn.dataset.title+' illustration'
  $('#preview-title').textContent=btn.dataset.title
+ $('#projectAbout').textContent=btn.querySelector('.description').textContent
  $('#repoName').textContent=btn.dataset.name+' · '+btn.querySelector('em').textContent
  dlg.showModal()
 }

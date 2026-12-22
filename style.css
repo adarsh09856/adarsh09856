@@ -111,7 +111,11 @@ input{color:white;background:#101722;max-width:70%;width:380px;border:1px solid 
 .cover strong{font-weight:610;letter-spacing:-.04em;line-height:1.22;font-size:23px;margin:18px 0 6px}
 .cover span,.context,#repoName{color:var(--dim);font-weight:420}
 .cover .slug{display:none}
-.cover em{display:flex;align-items:center;gap:7px;color:#b9c9db;font:13px monospace;margin:17px 0 0}
+.cover .description{line-height:1.55;font-size:16px;margin-bottom:20px}
+#projectAbout{margin:19px 0 0;font-size:17px;line-height:1.55;color:#e2e7f3;max-width:63ch}
+#preview #repoName{border-top:1px solid var(--line);padding-top:12px}
+#preview img{max-height:52dvh}
+.cover em{display:flex;align-items:center;gap:7px;color:#b9c9db;font:13px monospace;margin:auto 0 0}
 .cover svg{width:14px;height:16px;color:var(--lime)}
 .context{margin:18px 0 30px;font-size:17px;max-width:620px}
 .more{margin:44px auto 0}
