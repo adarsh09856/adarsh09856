@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adarsh Nule — Creative developer</title>
+<meta name="description" content="Explore Adarsh Nule’s interactive 3D booking projects, from picking a seat in a cinema to lifting the roof off a jet.">
+<meta name="theme-color" content="#080b14">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><script type="module" src="scene.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-8-8 8 8-8 8"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7A11.6 11.6 0 0 0 8.3 23.3c.58.1.8-.26.8-.56V20.5c-3.25.7-3.93-1.37-3.93-1.37-.52-1.36-1.28-1.72-1.28-1.72-1.06-.73.08-.71.08-.71 1.16.09 1.78 1.21 1.78 1.21 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.6-.29-5.32-1.29-5.32-5.74 0-1.27.46-2.31 1.2-3.12-.12-.3-.52-1.48.12-3.09 0 0 .99-.31 3.2 1.2A11.2 11.2 0 0 1 12 6.18c.98 0 1.97.12 2.91.39 2.22-1.51 3.2-1.2 3.2-1.2.65 1.61.25 2.8.12 3.09.75.81 1.2 1.85 1.2 3.12 0 4.46-2.73 5.44-5.33 5.73.42.36.8 1.06.8 2.16v3.27c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></symbol>
+</defs></svg>
+<header class="wrap"><a href="#home" aria-label="Adarsh Nule home"><img width="59" height="35" src="assets/mark.svg" alt="AN"></a>
+<nav><a href="#work">Projects</a><a href="#experience">Experience</a></nav>
+<div class="topright"><button id="motion" aria-label="Pause animation" title="Pause animation"><svg viewBox="0 0 24 24"><path d="M8 6v12M16 6v12"/></svg></button>
+<a class="contact" href="#contact">Get in touch <svg><use href="#out"/></svg></a></div></header>
+<main id="home">
+<section id="hero">
+<div class="sky"></div>
+<div class="wrap frame">
+<div class="intro">
+<div class="eyebrow"><i></i> Creative developer <b>/</b> India</div>
+<h1>Adarsh<br> Nule<span>.</span></h1>
+<p>I build interactive 3D experiences and web apps that let you try things before you book.</p>
+<div class="actions"><a class="primary" href="#work">Explore projects <svg class="down"><use href="#arrow"/></svg></a>
+<a class="plain" href="https://github.com/adarsh09856"><svg><use href="#github"/></svg> GitHub <svg class="small"><use href="#out"/></svg></a></div>
+</div>
+<div id="stage" tabindex="0" role="group" aria-label="Animated portrait of Adarsh. Drag or use arrow keys to turn the orbital rings. Double click to reset.">
+<div class="halo"></div><img id="still" src="assets/adarsh.webp" alt="Adarsh Nule in blue with clear glasses" fetchpriority="high">
+<div class="orbitHint"><svg viewBox="0 0 36 18"><path d="M12 14C-9 9 5 3 18 3s27 7 6 11m4-5-5 5 6 2"/></svg> Drag to orbit</div>
+</div>
+</div></section>
+<section id="work" class="wrap block">
+<div class="sectiontop"><h2>Selected work<sup>03</sup></h2><div class="pager"><button id="prev" aria-label="Previous project"><svg><use href="#arrow"/></svg></button><button id="next" aria-label="Next project"><svg><use href="#arrow"/></svg></button></div></div>
+<div class="project">
+<div id="imageArea"><a id="demo" href="https://source-eight-tau.vercel.app/" aria-label="Open live demo" target="_blank" rel="noopener"><img src="assets/flight.jpg" width="1320" height="840" alt="Flight booking experience" id="shot"></a></div>
+<div class="projecttext" aria-live="polite"><div class="mono index" id="num">01 / 03</div>
+<h3 id="title">Flight booking</h3><p id="desc">Lift the roof off a jet, choose a seat and look around the cabin before getting a boarding pass.</p>
+<div class="actions"><a id="live" class="primary" target="_blank" rel="noopener" href="https://source-eight-tau.vercel.app/">Live demo <svg><use href="#out"/></svg></a><a class="plain" id="code" href="https://github.com/adarsh09856/3d-flight-booking"><svg><use href="#github"/></svg> Source</a></div></div></div>
+<div class="tabs" aria-label="Select a project"><button aria-pressed="true">Flight</button><button aria-pressed="false">Cinema</button><button aria-pressed="false">Bus</button></div>
+</section>
+<section id="experience" class="block wrap"><h2>Project experience</h2>
+<details open><summary>3D interaction</summary><p>For the flight demo, I built a camera path from the outside of the aircraft to the seat map. Selecting a seat changes the view inside the cabin. You can also drag to explore at your own pace.</p><small>Three.js · WebGL · JavaScript</small></details>
+<details><summary>Real-time media</summary><p>In the cinema project, I mapped video onto a screen in a 3D auditorium. With a video source connected, the lighting follows the film. I also built seat previews, snack selection and QR tickets.</p><small>Video textures · Web Audio · QR codes</small></details>
+<details><summary>Booking systems</summary><p>I connected route search, seat selection and cancellation in the bus demo. For Flight and Cinema I also built local Node servers with SQLite. The public demos keep bookings in the visitor’s browser.</p><small>Node.js · SQLite · Browser storage</small></details>
+<details id="privateInfo"><summary><svg aria-hidden="true"><use href="#lock"/></svg>Private repositories <sup>52</sup></summary>
+<div class="search"><input type="search" id="filter" placeholder="Find a repository" aria-label="Search private repository names"><span id="total" aria-live="polite">52 of 52</span></div>
+<ul class="private-list"><li><svg aria-hidden="true"><use href="#lock"/></svg>3silicon-website-variant-1</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>3silicon-website-variant-2</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>3silicon-website-variant-3</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>agentlab-analysed</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>ai-surveillance-dashboard</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>ai-surveillance-dashboard-variant</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>Aipoweredgrievanceplatform</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>alert-watch-core</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>askmeanythink</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>backendmart</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>BHUTAN-FAST-RATE</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>bhutan-health-trust-fund</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>Card</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>Chabotd</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>Chatbot</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>Chatbot-jr</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>chess-explorer</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>chesspals-variant</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>chhimid-consulting-international</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>citizen-connect</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>citizen-connect-ai</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>civic-speak-ai</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>dating</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>dog</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>Druckmart-Alibaba-Style-Mega-B2B-B2C-Marketplace</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>Gee</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>Gh</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>Golden-Takin-Holidays</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>growth-code-core</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>hab-bhutan-platform</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>happyness-education-consultancy</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>heritage-guide-blueprint</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>heritage-guide-blueprint-54</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>ludrong-hotel-thimphu</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>naknic-forge-synergy</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>new</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>newanalyst</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>Newhair</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>newq</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>news-paper-r</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>nextjs-ai-chatbot</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>NGO-Management-</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>Quiz-</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>religion</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>silicon-craftsman</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>ss</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>supabase-project-hub</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>Takin-Mart-ecom</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>tech-bridge-build</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>tms-2</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>tms-saas-pro</li>
+<li><svg aria-hidden="true"><use href="#lock"/></svg>womensafety</li></ul></details>
+</section>
+<footer class="wrap block" id="contact"><div class="eyebrow"><i></i> Work together</div><h2>Have a project in mind?</h2>
+<a class="primary" href="https://www.instagram.com/swe_adarsh_nule/">Message on Instagram <svg><use href="#out"/></svg></a>
+<div class="end"><span>© 2026 Adarsh Nule</span><a href="#home">Back to top ↑</a></div></footer>
+</main></body></html>
