@@ -12,7 +12,7 @@ let paused=reduced.matches, current=0
 function choose(index){
  current=(index+projects.length)%projects.length
  const [name,id,url,copy]=projects[current]
- $('#num').textContent='0'+(current+1)+' / 03'
+ $('#num').textContent='0'+(current+1)+' / 03 · '+[7,4,4][current]+' commits'
  $('#title').textContent=name
  $('#desc').textContent=copy
  $('#live').href=$('#demo').href='https://'+url+'.vercel.app/'
@@ -43,23 +43,42 @@ area.onpointermove=e=>{
  $('#demo').style.transform='rotateY('+((e.clientX-b.left)/b.width-.5)*9+'deg) rotateX('+(.5-(e.clientY-b.top)/b.height)*9+'deg)'
 }
 area.onpointerleave=()=>$('#demo').style.transform=''
-function revealIndex(){
- if(location.hash==='#privateInfo'){
-  $('#privateInfo').open=true
-  $('#privateInfo').scrollIntoView()
- }
+const dlg=$('#preview')
+$('.private-list').onclick=e=>{
+ const btn=e.target.closest('.cover')
+ if(!btn)return
+ $('#poster').src=btn.querySelector('img').src
+ $('#poster').alt=btn.dataset.title+' illustration'
+ $('#preview-title').textContent=btn.dataset.title
+ $('#repoName').textContent=btn.dataset.name+' · '+btn.querySelector('em').textContent
+ dlg.showModal()
 }
-window.addEventListener('hashchange',revealIndex)
-revealIndex()
+$('.dismiss').onclick=()=>dlg.close()
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()})
 const list=[...document.querySelectorAll('.private-list li')]
-$('#filter').oninput=e=>{
+const more=document.createElement('button')
+more.className='primary more'
+more.textContent='Show all 52 projects ↓'
+$('.private-list').after(more)
+let expanded=false
+more.onclick=()=>{
+ expanded=!expanded
+ more.textContent=expanded?'Show featured only ↑':'Show all 52 projects ↓'
+ if(!expanded)$('#privateInfo').scrollIntoView()
+ filter()
+}
+function filter(){
+ const query=$('#filter').value.trim().toLowerCase()
+ more.hidden=!!query
  let count=0
  for(const item of list){
-  item.hidden=!item.textContent.toLowerCase().includes(e.target.value.trim().toLowerCase())
+  item.hidden=query?!item.textContent.toLowerCase().includes(query):(!expanded&&count>=9)
   if(!item.hidden)count++
  }
  $('#total').textContent=count+' of '+list.length
 }
+$('#filter').oninput=filter
+filter()
 const stage=$('#stage'),motion=$('#motion')
 const TAU=Math.PI*2
 let time=0,turn=0,vertical=0,drag,screenX=0,screenY=0,vis=true
@@ -122,11 +141,11 @@ async function scene(){
  for(let i=0;i<pos.count;i++){
   const x=pos.getX(i),y=pos.getY(i)
   const bump=(cx,cy,rx,ry)=>Math.exp(-(((x-cx)/rx)**2+((y-cy)/ry)**2))
-  const head=1.37*Math.sqrt(Math.max(0,1-((x+.16)/2.14)**2-((y-1.44)/2.98)**2))
-  const lenses=bump(-1,1.54,.87,.64)+bump(.68,1.54,.87,.64)
-  const cheek=bump(-1.18,.98,.6,.46)+bump(.75,.98,.6,.46)
-  pos.setZ(i,head+.34*bump(-.27,1.17,.26,.8)+.32*bump(-.3,.89,.39,.27)+.14*cheek+
-   .28*lenses+.28*bump(-.23,-.13,.94,.78)+.36*bump(0,3.65,1.75,1.32)+.4*bump(0,-4,3.3,1.85))
+  const head=1.37*Math.sqrt(Math.max(0,1-((x+.06)/2.39)**2-((y-1.09)/3.18)**2))
+  const lenses=bump(-1.01,.95,.88,.74)+bump(.95,1.05,.92,.7)
+  const cheek=bump(-1.2,.24,.58,.45)+bump(1.2,.24,.58,.45)
+  pos.setZ(i,head+.34*bump(-.04,.54,.33,.85)+.32*bump(-.02,.17,.53,.28)+.14*cheek+
+   .28*lenses+.28*bump(-.02,-.8,1.3,1.05)+.36*bump(0,3.65,2.25,1.45)+.4*bump(0,-4,3.3,1.85))
  }
  const portrait=new THREE.Mesh(relief,new THREE.MeshBasicMaterial({map:texture,transparent:true,alphaTest:.035}))
  portrait.material.onBeforeCompile=shader=>{
@@ -192,12 +211,13 @@ async function scene(){
  draw=t=>{
   const a=t*TAU/6
   dx+=.09*(screenX-dx);dy+=.09*(screenY-dy)
-  portrait.rotation.y=.079*Math.sin(a)+dx*.23+.115*Math.sin(turn)
-  portrait.rotation.x=.014*Math.cos(a)-dy*.08-vertical*.06
-  portrait.position.y=-.16+.036*Math.sin(a)
+  portrait.rotation.y=.145*Math.sin(a)+dx*.25+.15*Math.sin(turn)
+  portrait.rotation.x=.062*Math.cos(2*a)-dy*.095-vertical*.065
+  portrait.rotation.z=.039*Math.sin(a+.5)
+  portrait.position.y=-.24+.078*Math.sin(2*a)
   sculpture.position.set(-3.5+.24*Math.sin(a+turn),-1.66+.42*Math.sin(a+turn),3.2)
   sculpture.rotation.set(.27+.24*Math.cos(a),-.36+.16*Math.sin(a+turn),a/4+.18+turn)
-  knot.position.set(3.43+.19*Math.sin(a+turn),2.44+.29*Math.cos(a+turn),2.2)
+  knot.position.set(3.76+.19*Math.sin(a+turn),2.44+.29*Math.cos(a+turn),2.2)
   knot.rotation.set(.37*Math.cos(a)+vertical,.5+turn+a,.4)
   chrome.uniforms.phase.value=a
   orbits.forEach(({plane,ball,r},i)=>{
