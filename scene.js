@@ -132,7 +132,7 @@ async function scene(){
  const camera=new THREE.OrthographicCamera(-6,6,5,-5,.1,80)
  camera.position.z=26
  const world=new THREE.Scene()
- const texture=await new THREE.TextureLoader().loadAsync('assets/adarsh.webp')
+ const texture=await new THREE.TextureLoader().loadAsync('assets/character-0b70719.webp')
  texture.colorSpace=THREE.SRGBColorSpace
  texture.anisotropy=Math.min(4,renderer.capabilities.getMaxAnisotropy())
  const relief=new THREE.PlaneGeometry(7.92,9.9,128,160)

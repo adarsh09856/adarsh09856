@@ -1,4 +1,4 @@
-[![Adarsh Nule, creative developer based in India. Open my interactive 3D portfolio.](./portrait.webp?v=2)](https://adarsh-nule-portfolio.vercel.app/)
+[![Adarsh Nule, creative developer based in India. Open my interactive 3D portfolio.](./animated-creator-167a306.webp)](https://adarsh-nule-portfolio.vercel.app/)
 
 I build interactive apps that let people try a decision before they make it. My favorite example is a cinema seat map. Tap a seat and the camera moves there so you can check the view before you book.
 
