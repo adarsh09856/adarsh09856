@@ -133,3 +133,5 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:1030px){nav{gap:22px;margin-right:24px}.private-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){h1{font-size:clamp(47px,14.9vw,98px)}.cover strong{font-size:21px}.private-list{gap:26px 16px}.search{font-size:14px}.context{font-size:16px}}
 @media(max-width:570px){.private-list{grid-template-columns:1fr}.activity img{min-width:575px}dialog{padding:15px}.cover strong{margin-top:13px}}
+
+.year-switch{display:flex;gap:7px;flex-wrap:wrap;margin:28px 0 0}.year-switch a{border:1px solid var(--line);border-radius:99px;padding:10px 21px;font-size:15px}.year-switch a[aria-current],.year-switch a:hover{background:var(--lime);color:var(--bg)}.yearlink{color:var(--lime)}#activity{scroll-margin:100px}.activity figure{margin-top:22px}.activity img{height:auto}.year-switch a:focus-visible{outline:3px solid white}

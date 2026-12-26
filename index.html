@@ -104,16 +104,18 @@
 <dialog id="preview" aria-labelledby="preview-title" aria-describedby="projectAbout"><div><h3 id="preview-title">Preview</h3><button aria-label="Close preview" class="dismiss">×</button></div>
 <img id="poster" alt="Project concept"><p id="projectAbout"></p><p id="repoName"></p></dialog>
 </section>
-<section class="wrap block activity"><h2>GitHub activity</h2>
-<figure><img src="assets/activity.svg" loading="lazy" width="1120" height="420" alt="4,554 contributions, 141 active days, 47 days longest streak. 62 repositories and 10,492 default branch commits across all authors."></figure>
+<section class="wrap block activity" id="activity"><h2>GitHub activity</h2>
+<div class="year-switch" aria-label="Contribution year"><a href="#activity-2026">2026</a><a href="#activity-2025">2025</a><a href="#activity-2024">2024</a><a href="#totals">Repo totals</a></div>
+<figure><img id="calendar" src="assets/year-2026.svg" width="1120" height="351" alt="2026 contribution calendar"></figure>
+<a class="yearlink" href="https://github.com/adarsh09856?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31">Open year on GitHub ↗</a>
 <p>TypeScript · JavaScript · HTML · Python · PHP</p></section>
 <section id="experience" class="block wrap"><h2>Project experience</h2>
-<details open><summary>3D interaction</summary><p>For the flight demo, I built a camera path from the outside of the aircraft to the seat map. Selecting a seat changes the view inside the cabin. You can also drag to explore at your own pace.</p><small>Three.js · WebGL · JavaScript</small></details>
+<details><summary>Resort booking</summary><p>I built a scrollable collection of 18 suites, interactive room tours and a guest service workflow. <a href="https://github.com/adarsh09856/3d-hotel-booking">Explore the frontend ↗</a></p></details><details open><summary>3D interaction</summary><p>For the flight demo, I built a camera path from the outside of the aircraft to the seat map. Selecting a seat changes the view inside the cabin. You can also drag to explore at your own pace.</p><small>Three.js · WebGL · JavaScript</small></details>
 <details><summary>Real-time media</summary><p>In the cinema project, I mapped video onto a screen in a 3D auditorium. With a video source connected, the lighting follows the film. I also built seat previews, snack selection and QR tickets.</p><small>Video textures · Web Audio · QR codes</small></details>
 <details><summary>Booking systems</summary><p>I connected route search, seat selection and cancellation in the bus demo. For Flight and Cinema I also built local Node servers with SQLite. The public demos keep bookings in the visitor’s browser.</p><small>Node.js · SQLite · Browser storage</small></details>
 
 </section>
 <footer class="wrap block" id="contact"><div class="eyebrow"><i></i> Work together</div><h2>Have a project in mind?</h2>
-<a class="primary" href="https://www.instagram.com/swe_adarsh_nule/">Message on Instagram <svg><use href="#out"/></svg></a>
+<a class="primary" href="mailto:support@kodewaves.in">support@kodewaves.in</a> <a class="plain" href="https://www.instagram.com/swe_adarsh_nule/">Instagram <svg><use href="#out"/></svg></a>
 <div class="end"><span>© 2026 Adarsh Nule</span><a href="#home">Back to top ↑</a></div></footer>
-</main></body></html>
+</main><script type="module" src="assets/years.js"></script></body></html>

@@ -6,7 +6,27 @@ I build interactive apps that let people try a decision before they make it. My 
 
 ## GitHub activity
 
-![GitHub contribution calendar and repository totals](./assets/activity.svg)
+[**2026**](https://adarsh-nule-portfolio.vercel.app/#activity-2026) · [**2025**](https://adarsh-nule-portfolio.vercel.app/#activity-2025) · [**2024**](https://adarsh-nule-portfolio.vercel.app/#activity-2024)
+
+![Current year contributions](./assets/year-2026.svg)
+
+<details><summary>2025 contributions</summary>
+
+![2025 activity](./assets/year-2025.svg)
+
+</details>
+
+<details><summary>2024 contributions</summary>
+
+![2024 activity](./assets/year-2024.svg)
+
+</details>
+
+<details><summary>Repository and commit totals · December 2026 snapshot</summary>
+
+![Repository totals](./assets/activity.svg)
+
+</details>
 
 **Main languages** · TypeScript (28 repos) · JavaScript (10) · HTML (8) · Python (2) · PHP (1)
 
@@ -17,7 +37,9 @@ I build interactive apps that let people try a decision before they make it. My 
 | [![Jet above the clouds](./assets/flight.jpg)](https://source-eight-tau.vercel.app/) | [![View from inside a 3D cinema](./assets/movie.jpg)](https://3d-movie-booking.vercel.app/) | [![Interactive coach](./assets/bus.jpg)](https://3d-bus-booking.vercel.app/) |
 | Lift the roof and explore the cabin. | Compare sightlines and add snacks. | Step inside a coach and pick a berth. |
 | [**Try Flight ↗**](https://source-eight-tau.vercel.app/) · [Code](https://github.com/adarsh09856/3d-flight-booking) | [**Try Cinema ↗**](https://3d-movie-booking.vercel.app/) · [Code](https://github.com/adarsh09856/3d-movie-booking) | [**Try Bus ↗**](https://3d-bus-booking.vercel.app/) · [Code](https://github.com/adarsh09856/3d-bus-booking) |
-| 7 commits | 4 commits | 4 commits |
+
+
+[**3D Resort Booking**](https://github.com/adarsh09856/3d-hotel-booking) · Explore 18 suites, check in and try room service.
 
 ## Private work
 
@@ -198,3 +220,5 @@ I built route search, berth selection and ticket cancellation for Bus. For Cinem
 ---
 
 **Have a project in mind?** [Message @swe_adarsh_nule ↗](https://www.instagram.com/swe_adarsh_nule/)
+
+[Hire me · support@kodewaves.in](mailto:support@kodewaves.in) · © 2026 Adarsh Nule
